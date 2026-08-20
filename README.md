@@ -14,7 +14,7 @@
 
 ## About Me
 
-Hi, I'm Kevin Zambrano P. I am a software developer passionate about building useful, efficient, and user-friendly digital solutions. I enjoy learning new technologies, improving my skills, and turning ideas into real projects.
+Hi, I'm Kevin Zambrano P.
 
 This repository is a personal space where I share my learning, experiments, and projects.
 
